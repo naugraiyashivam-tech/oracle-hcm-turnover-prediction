@@ -1,0 +1,18 @@
+# Ignore confidential HR data and generated models
+data/*.csv
+data/*.xlsx
+models/*.pkl
+models/*.png
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
